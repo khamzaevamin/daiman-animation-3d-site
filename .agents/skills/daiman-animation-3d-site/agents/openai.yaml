@@ -1,0 +1,4 @@
+interface:
+  display_name: "DAIMAN animation 3D Site"
+  short_description: "Научись создавать свой первый 3D-сайт по одному шагу"
+  default_prompt: "Используй $daiman-animation-3d-site. Я новичок и хочу сам сделать анимационный 3D-сайт. Дай одно небольшое задание и дождись моего ответа."
